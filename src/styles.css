@@ -1,0 +1,97 @@
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --white: #fff;
+  --grey: #ddd;
+  --black-primary: #333;
+  --black-secondary: #4a4a4a;
+  --cta-primary: #3a5cca;
+  --cta-primary-hover: #3a3aca;
+}
+
+body {
+  min-height: 100vh;
+  font-family: Robota, sans-serif;
+  align-content: center;
+  background: var(--grey);
+}
+
+.form-wrap {
+  background-color: var(--white);
+  width: calc(100% - 20px);
+  max-width: 500px;
+  padding: 30px;
+  margin-inline: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(20, 20, 20, 0.4);
+}
+
+.form-wrap h2 {
+  text-align: center;
+  margin-block: 50px 20px;
+  font-size: 1.8rem;
+  color: var(--black);
+}
+
+label {
+  display: block;
+  color: var(--black-secondary);
+}
+
+input:not([type="checkbox"]) {
+  width: 100%;
+  display: block;
+  margin-bottom: 20px;
+  padding: 8px 10px;
+  font-size: 1rem;
+  border-radius: 6px;
+  border: 1px solid var(--grey);
+}
+
+input[type="checkbox"] {
+  margin-left: 10px;
+}
+
+.submit-btn {
+  display: block;
+  width: 100%;
+  border: none;
+  padding: 0.7rem;
+  margin: 30px auto;
+  text-align: center;
+  background: var(--cta-primary);
+  color: var(--white);
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: bold;
+}
+
+.submit-btn:hover {
+  cursor: pointer;
+  background: var(--cta-primary-hover);
+}
+
+.submit-btn:disabled {
+  cursor: not-allowed;
+}
+
+.confirmation {
+  margin-bottom: 20px;
+}
+
+.confirmation h3 {
+  color: var(--cta-primary);
+  font-size: 1.4rem;
+  margin-bottom: 20px;
+}
+
+.confirmation p {
+  margin-bottom: 10px;
+  font-size: 1rem;
+}
